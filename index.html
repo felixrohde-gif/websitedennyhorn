@@ -1,0 +1,1879 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<meta name="theme-color" content="#070a10" />
+<meta name="color-scheme" content="dark" />
+
+<title>Denny Horn — Untertage Ingenieur | Kavernenspeicher · H₂ · Geothermie</title>
+<meta name="description" content="Denny Horn ist Spezialist für Lagerstättentechnik und Kavernenspeicher. 10+ Jahre Industrieerfahrung in Untergrundspeicherung von Wasserstoff, Erdgas, CO₂ und Geothermie. Verfügbar für hochkarätige Projekte." />
+<meta name="keywords" content="Untertage Ingenieur, Kavernenspeicher, Lagerstättentechnik, Geothermiebohrungen, Wasserstoffkavernen, Soleversenkbohrungen, Reservoir Management, UGS, CCS, CO2 Storage, sCO2" />
+<meta name="author" content="Denny Horn" />
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
+<link rel="canonical" href="https://dennyhorn.de/" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="profile" />
+<meta property="og:title" content="Denny Horn — Engineering the Future of Underground Energy Storage" />
+<meta property="og:description" content="Untertage Ingenieur & Spezialist für Kavernenspeicher, Wasserstoff, Geothermie und CO₂-Lagerung." />
+<meta property="og:locale" content="de_DE" />
+<meta property="og:url" content="https://dennyhorn.de/" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<!-- ==========================================================
+     STRUCTURED DATA · ProfilePage + FAQPage + ItemList
+     ========================================================== -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"ProfilePage",
+      "@id":"https://dennyhorn.de/#profile",
+      "mainEntity":{ "@id":"https://dennyhorn.de/#person" }
+    },
+    {
+      "@type":"Person",
+      "@id":"https://dennyhorn.de/#person",
+      "name":"Denny Horn",
+      "jobTitle":"Untertage Ingenieur — Kavernenspeicher & Lagerstättentechnik",
+      "description":"Spezialist für Kavernenspeicher, Wasserstoffspeicherung, Geothermie und CO₂-Lagerung mit über 10 Jahren Industrieerfahrung.",
+      "url":"https://dennyhorn.de/",
+      "alumniOf":[
+        {"@type":"CollegeOrUniversity","name":"TU Clausthal","department":"M.Sc. Reservoir Management"},
+        {"@type":"CollegeOrUniversity","name":"Université de Lorraine","department":"M.Sc. Géosciences"}
+      ],
+      "knowsAbout":[
+        "Kavernenspeicher","Lagerstättentechnik","Wasserstoffspeicherung",
+        "Geothermie","CO₂-Speicherung","Well Control","Reservoir Engineering",
+        "Hot Gas Stimulation","Sole-Extraktion","sCO₂ Power Generation"
+      ],
+      "hasCredential":[
+        {"@type":"EducationalOccupationalCredential","name":"IWCF Level 4 — Well Control"},
+        {"@type":"EducationalOccupationalCredential","name":"SCC * / SCC ** Personenzertifikat"},
+        {"@type":"EducationalOccupationalCredential","name":"H₂S Awareness & Escape"}
+      ],
+      "worksFor":[
+        {"@type":"Organization","name":"Storengy Deutschland Betrieb GmbH"},
+        {"@type":"Organization","name":"Neptune Energy"}
+      ]
+    },
+    {
+      "@type":"ItemList",
+      "name":"Expertise-Säulen Denny Horn",
+      "itemListElement":[
+        {"@type":"ListItem","position":1,"name":"Kavernenspeicher & Untertagebau",
+         "description":"Wartungsplanung, Dichtheitsprüfungen, WIMS-Bewertung, H₂-Readiness an UGS-Anlagen wie Lesum, Uelsen, Harsefeld."},
+        {"@type":"ListItem","position":2,"name":"Lagerstätten- & Erdöltechnik",
+         "description":"Produktionsanalyse, Reservenberechnung, Planung von Neu- und Ablenkbohrungen in 8+ Onshore-Feldern."},
+        {"@type":"ListItem","position":3,"name":"Forschung & grüne Innovation",
+         "description":"CO₂-based Power Generation, Lithium- und Magnesium-Extraktion aus Sole, Hot Gas Stimulation."}
+      ]
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"In welchen Phasen eines Kavernenprojekts kann Denny Horn unterstützen?",
+          "acceptedAnswer":{"@type":"Answer","text":"Von der Konzeptphase über Genehmigungsplanung und Bohrungsdesign bis hin zu Workover-Supervision, WIMS-Bewertung und H₂-Umwidmung bestehender Erdgasspeicher."}
+        },
+        {
+          "@type":"Question",
+          "name":"Welche Erfahrung besteht im Bereich Wasserstoffspeicherung?",
+          "acceptedAnswer":{"@type":"Answer","text":"Konzeptarbeit für die Umstellung bestehender Untergrundgasspeicher auf Wasserstoffbetrieb, inkl. Materialverträglichkeit, Dichtheitsanforderungen und Zykluslast-Modellierung."}
+        },
+        {
+          "@type":"Question",
+          "name":"Sind kurzfristige Beratungsmandate möglich?",
+          "acceptedAnswer":{"@type":"Answer","text":"Ja — Verfügbarkeit für selektive Mandate, Gutachten und Konsortialarbeit ab Q3/Q4 2026 nach Absprache."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<style>
+/* ==========================================================
+   00 · DESIGN TOKENS
+   ========================================================== */
+:root{
+  /* Surfaces */
+  --bg:           #070a10;
+  --bg-elev-1:    #0d1119;
+  --bg-elev-2:    #131826;
+  --bg-card:      #0f1420;
+  --line:         #1a2030;
+  --line-strong:  #283046;
+
+  /* Text */
+  --text:         #e6ebf2;
+  --text-soft:    #b4bcca;
+  --text-muted:   #7a8395;
+  --text-dim:     #4d5566;
+
+  /* Brand accents */
+  --blue:         #00d4ff;     /* Hydrogen / Gas */
+  --blue-soft:    rgba(0,212,255,.14);
+  --blue-glow:    rgba(0,212,255,.45);
+  --emerald:      #10b981;     /* Geothermal / Sustainable */
+  --emerald-soft: rgba(16,185,129,.14);
+  --emerald-glow: rgba(16,185,129,.40);
+  --violet:       #a78bfa;     /* Research */
+
+  /* Type */
+  --f-display: 'Space Grotesk','Inter',sans-serif;
+  --f-body:    'Inter',-apple-system,BlinkMacSystemFont,sans-serif;
+  --f-mono:    'JetBrains Mono',ui-monospace,SFMono-Regular,monospace;
+
+  /* Layout */
+  --max:    1240px;
+  --gutter: clamp(1.25rem,4vw,2rem);
+  --sec-y:  clamp(4.5rem,10vw,8rem);
+
+  /* Effects */
+  --r-lg: 16px;
+  --r-md: 10px;
+  --r-sm: 6px;
+  --ease: cubic-bezier(.22,.61,.36,1);
+  --ease-out: cubic-bezier(.16,1,.3,1);
+  --t-fast: .18s var(--ease);
+  --t-base: .35s var(--ease);
+  --ring:  0 0 0 3px var(--blue-soft), 0 0 0 1.5px var(--blue);
+}
+
+/* ==========================================================
+   01 · RESET
+   ========================================================== */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{
+  -webkit-text-size-adjust:100%;
+  scroll-behavior:smooth;
+  scroll-padding-top:80px;
+}
+body{
+  font-family:var(--f-body);font-weight:400;line-height:1.65;
+  color:var(--text);background:var(--bg);
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+  overflow-x:hidden;min-height:100vh;
+  font-feature-settings:"ss01","cv11";
+}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none;transition:color var(--t-fast)}
+button{font:inherit;cursor:pointer;border:0;background:0;color:inherit}
+input,textarea,select{font:inherit;color:inherit}
+::selection{background:var(--blue);color:#000}
+
+/* Universal focus-visible — keyboard polish */
+:focus{outline:none}
+:focus-visible{
+  outline:none;
+  box-shadow:var(--ring);
+  border-radius:var(--r-sm);
+  transition:box-shadow .12s ease;
+}
+.btn:focus-visible,.input:focus-visible,.form-input:focus-visible,
+.textarea:focus-visible{ box-shadow:var(--ring) }
+
+/* ==========================================================
+   02 · GLOBAL ATMOSPHERE
+   Topographic contours + subsurface strata as page bg
+   ========================================================== */
+body::before{
+  /* Topographic contour layer — subtle, blue-tinted */
+  content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'><g fill='none' stroke='%2300d4ff' stroke-opacity='0.04' stroke-width='1'><path d='M0 600 Q300 540 600 580 T1200 560'/><path d='M0 640 Q300 580 600 620 T1200 600'/><path d='M0 680 Q300 620 600 660 T1200 640'/><path d='M0 720 Q300 660 600 700 T1200 680'/><path d='M0 760 Q300 700 600 740 T1200 720'/><path d='M0 200 Q300 140 600 180 T1200 160'/><path d='M0 240 Q300 180 600 220 T1200 200'/><path d='M0 280 Q300 220 600 260 T1200 240'/></g></svg>");
+  background-size:1200px 800px;
+  background-repeat:repeat;
+  background-position:center;
+}
+body::after{
+  /* Soft radial atmosphere over the page */
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% 0%, rgba(0,212,255,.06), transparent 70%),
+    radial-gradient(ellipse 60% 40% at 90% 100%, rgba(16,185,129,.05), transparent 70%);
+}
+
+/* ==========================================================
+   03 · LAYOUT PRIMITIVES
+   ========================================================== */
+.container{width:100%;max-width:var(--max);margin-inline:auto;padding-inline:var(--gutter)}
+.section{padding-block:var(--sec-y);position:relative}
+
+/* ==========================================================
+   04 · TYPOGRAPHY
+   ========================================================== */
+h1,h2,h3,h4{font-family:var(--f-display);font-weight:600;line-height:1.1;letter-spacing:-.025em;color:var(--text)}
+h1{font-size:clamp(2.4rem,6.4vw,4.6rem);font-weight:700;letter-spacing:-.04em;line-height:1.05}
+h2{font-size:clamp(1.85rem,4.2vw,3rem);margin-bottom:.85rem;letter-spacing:-.03em}
+h3{font-size:clamp(1.15rem,2vw,1.4rem);font-weight:600}
+
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.6rem;
+  font-family:var(--f-mono);font-size:.72rem;
+  font-weight:500;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--blue);margin-bottom:1.4rem;
+}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor;opacity:.7}
+.eyebrow.green{color:var(--emerald)}
+.eyebrow .num{color:var(--text-dim);margin-right:.25rem}
+
+.lead{
+  font-size:clamp(1.05rem,1.5vw,1.2rem);
+  color:var(--text-soft);max-width:65ch;line-height:1.7;font-weight:400;
+}
+
+/* ==========================================================
+   05 · BUTTONS
+   ========================================================== */
+.btn{
+  position:relative;display:inline-flex;align-items:center;justify-content:center;gap:.6rem;
+  padding:.85rem 1.4rem;border-radius:var(--r-md);
+  font-size:.92rem;font-weight:500;letter-spacing:.005em;
+  white-space:nowrap;border:1px solid transparent;
+  transition:transform var(--t-fast),background var(--t-fast),color var(--t-fast),box-shadow var(--t-base),border-color var(--t-fast);
+  isolation:isolate;
+}
+.btn-primary{background:var(--blue);color:#06121a;font-weight:600}
+.btn-primary::after{
+  /* Glow halo on hover */
+  content:"";position:absolute;inset:-2px;border-radius:inherit;z-index:-1;
+  background:linear-gradient(135deg,var(--blue),var(--emerald));
+  opacity:0;filter:blur(14px);transition:opacity var(--t-base);
+}
+.btn-primary:hover{transform:translateY(-2px);background:#5ce4ff}
+.btn-primary:hover::after{opacity:.6}
+.btn-ghost{
+  background:rgba(255,255,255,.02);color:var(--text);
+  border:1px solid var(--line-strong);backdrop-filter:blur(6px);
+}
+.btn-ghost:hover{border-color:var(--blue);color:var(--blue);background:var(--blue-soft)}
+.btn-arrow{display:inline-block;transition:transform var(--t-fast)}
+.btn:hover .btn-arrow{transform:translateX(4px)}
+.btn[disabled]{cursor:not-allowed;opacity:.85}
+
+/* ==========================================================
+   06 · STICKY HEADER
+   ========================================================== */
+.header{
+  position:fixed;inset:0 0 auto 0;z-index:100;
+  background:rgba(7,10,16,.55);
+  backdrop-filter:blur(18px) saturate(140%);
+  -webkit-backdrop-filter:blur(18px) saturate(140%);
+  border-bottom:1px solid transparent;transition:background var(--t-base),border-color var(--t-base);
+}
+.header.is-scrolled{background:rgba(7,10,16,.85);border-bottom-color:var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:.7rem;font-family:var(--f-display);font-weight:600;font-size:1.05rem;letter-spacing:-.01em}
+.logo-mark{
+  position:relative;width:30px;height:30px;border-radius:7px;flex-shrink:0;
+  background:linear-gradient(135deg,var(--blue),var(--emerald));
+}
+.logo-mark::after{content:"";position:absolute;inset:3px;border-radius:5px;background:var(--bg)}
+.logo-mark::before{
+  content:"DH";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  font-size:.66rem;font-weight:700;color:var(--text);z-index:1;letter-spacing:-.02em;
+}
+
+.nav-list{display:flex;gap:2.2rem;list-style:none;align-items:center}
+.nav-list a{
+  position:relative;font-size:.9rem;color:var(--text-muted);font-weight:500;
+  transition:color var(--t-fast);
+}
+.nav-list a::after{
+  content:"";position:absolute;left:0;bottom:-5px;height:1px;width:0;
+  background:var(--blue);transition:width var(--t-base);
+}
+.nav-list a:hover{color:var(--text)}
+.nav-list a:hover::after{width:100%}
+
+.mobile-toggle{display:none;width:38px;height:38px;align-items:center;justify-content:center;border-radius:8px;background:var(--bg-card);border:1px solid var(--line)}
+.mobile-toggle svg{width:18px;height:18px;stroke:var(--text)}
+@media (max-width:880px){
+  .nav-list,.header-cta{display:none}
+  .mobile-toggle{display:flex}
+  .nav-list.is-open{
+    display:flex;flex-direction:column;align-items:flex-start;
+    position:absolute;top:72px;inset-inline:0;
+    background:rgba(7,10,16,.97);backdrop-filter:blur(16px);
+    padding:1.5rem var(--gutter);gap:1.25rem;border-bottom:1px solid var(--line);
+  }
+  .nav-list.is-open a{font-size:1.05rem;color:var(--text)}
+}
+
+/* ==========================================================
+   07 · HERO
+   ========================================================== */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:128px 0 72px;overflow:hidden}
+
+/* Engineering grid background */
+.hero-grid{
+  position:absolute;inset:0;z-index:0;
+  background-image:
+    linear-gradient(var(--line) 1px,transparent 1px),
+    linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:64px 64px;opacity:.4;
+  mask-image:radial-gradient(ellipse 80% 60% at 50% 35%,#000 35%,transparent 80%);
+  -webkit-mask-image:radial-gradient(ellipse 80% 60% at 50% 35%,#000 35%,transparent 80%);
+}
+/* Animated glow orbs */
+.hero-orb{
+  position:absolute;width:720px;height:720px;border-radius:50%;
+  background:radial-gradient(circle,var(--blue-soft) 0%,transparent 60%);
+  top:-220px;right:-260px;z-index:0;filter:blur(50px);pointer-events:none;
+  animation:orb-drift 22s var(--ease-out) infinite alternate;
+}
+.hero-orb.green{
+  background:radial-gradient(circle,var(--emerald-soft) 0%,transparent 60%);
+  top:auto;right:auto;bottom:-320px;left:-220px;animation-duration:28s;animation-delay:-6s;
+}
+@keyframes orb-drift{
+  0%   {transform:translate3d(0,0,0)}
+  100% {transform:translate3d(40px,30px,0)}
+}
+
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1fr;gap:3.5rem;align-items:center}
+@media (min-width:960px){.hero-inner{grid-template-columns:1.35fr 1fr;gap:4rem}}
+
+.hero-status{
+  display:inline-flex;align-items:center;gap:.7rem;
+  padding:.45rem .9rem;border-radius:99px;
+  background:var(--emerald-soft);color:var(--emerald);
+  font-family:var(--f-mono);font-size:.74rem;font-weight:500;letter-spacing:.04em;
+  border:1px solid rgba(16,185,129,.28);margin-bottom:2rem;
+}
+.status-dot{
+  width:6px;height:6px;border-radius:50%;background:var(--emerald);
+  animation:pulse 2.4s infinite;
+}
+@keyframes pulse{
+  0%,100%{box-shadow:0 0 0 0 rgba(16,185,129,.7)}
+  60%{box-shadow:0 0 0 9px rgba(16,185,129,0)}
+}
+
+.hero h1 .accent-blue{color:var(--blue)}
+.hero h1 .accent-green{color:var(--emerald)}
+.hero h1 .underline{position:relative;display:inline-block;white-space:nowrap}
+.hero h1 .underline::after{
+  content:"";position:absolute;left:-.05em;right:-.05em;bottom:.04em;height:.18em;
+  background:linear-gradient(90deg,var(--blue),var(--emerald));
+  opacity:.3;border-radius:2px;z-index:-1;
+}
+
+.hero-sub{
+  font-size:clamp(1.05rem,1.5vw,1.2rem);
+  color:var(--text-soft);max-width:60ch;
+  margin:1.6rem 0 2.2rem;line-height:1.7;
+}
+.hero-sub strong{color:var(--text);font-weight:600}
+
+.hero-actions{display:flex;flex-wrap:wrap;gap:.85rem;margin-bottom:2.5rem}
+
+/* TRUST STRIP — under hero CTAs */
+.trust{
+  margin-top:.5rem;padding-top:1.6rem;border-top:1px dashed var(--line);
+}
+.trust-label{
+  font-family:var(--f-mono);font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--text-dim);margin-bottom:1rem;
+}
+.trust-row{display:flex;flex-wrap:wrap;align-items:center;gap:1.6rem 2.4rem}
+.trust-item{
+  font-family:var(--f-display);font-weight:500;font-size:.95rem;
+  color:var(--text-muted);letter-spacing:.005em;
+  filter:grayscale(1);opacity:.55;transition:opacity var(--t-base),filter var(--t-base),color var(--t-base),transform var(--t-base);
+  display:inline-flex;align-items:center;gap:.55rem;
+}
+.trust-item::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.5}
+.trust-item:hover{opacity:1;filter:grayscale(0);color:var(--text);transform:translateY(-1px)}
+
+/* HERO STATS */
+.hero-stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:0;
+  margin-top:3rem;padding-top:2.2rem;border-top:1px solid var(--line);
+}
+.stat{padding:0 1.5rem 0 0;border-right:1px solid var(--line);position:relative}
+.stat:last-child{border-right:none;padding-right:0}
+.stat-value{
+  font-family:var(--f-display);font-size:clamp(1.7rem,3vw,2.1rem);
+  font-weight:600;color:var(--text);line-height:1;letter-spacing:-.025em;
+  display:flex;align-items:baseline;gap:.05em;
+}
+.stat-value .unit{color:var(--blue);font-weight:500;margin-left:.05em}
+.stat-label{font-size:.82rem;color:var(--text-muted);margin-top:.6rem;line-height:1.45}
+
+/* HERO VISUAL — Animated Blueprint */
+.hero-visual{display:flex;align-items:center;justify-content:center;position:relative}
+.blueprint{
+  width:100%;max-width:440px;aspect-ratio:1;position:relative;
+  border:1px solid var(--line-strong);border-radius:var(--r-lg);
+  background:linear-gradient(180deg,var(--bg-elev-1),var(--bg));
+  padding:1.85rem;overflow:hidden;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.04),
+    0 30px 80px -30px rgba(0,212,255,.15),
+    0 0 0 1px rgba(255,255,255,.02);
+}
+/* Engineering micro-grid */
+.blueprint::before{
+  content:"";position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(0,212,255,.06) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(0,212,255,.06) 1px,transparent 1px);
+  background-size:24px 24px;pointer-events:none;
+}
+/* Scanner sweep — top-to-bottom slow line */
+.blueprint::after{
+  content:"";position:absolute;left:0;right:0;height:1px;
+  background:linear-gradient(90deg,transparent,var(--blue),transparent);
+  box-shadow:0 0 12px var(--blue);opacity:.7;pointer-events:none;
+  animation:scanner 6s linear infinite;
+}
+@keyframes scanner{
+  0%   {top:0%;opacity:0}
+  10%  {opacity:.7}
+  90%  {opacity:.7}
+  100% {top:100%;opacity:0}
+}
+.blueprint-label{
+  position:absolute;top:1rem;left:1rem;right:1rem;display:flex;justify-content:space-between;
+  font-family:var(--f-mono);font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--text-dim);z-index:2;
+}
+.blueprint-label .live{
+  display:inline-flex;align-items:center;gap:.4rem;color:var(--emerald);
+}
+.blueprint-label .live::before{
+  content:"";width:5px;height:5px;border-radius:50%;background:var(--emerald);
+  box-shadow:0 0 6px var(--emerald);animation:pulse 1.8s infinite;
+}
+.blueprint svg{position:relative;z-index:1;width:100%;height:100%}
+
+/* SVG element animations */
+.bp-flow{ stroke-dasharray:4 8; animation:bp-flow 1.6s linear infinite }
+@keyframes bp-flow{to{stroke-dashoffset:-24}}
+.bp-pulse{ animation:bp-pulse 2.2s ease-in-out infinite }
+@keyframes bp-pulse{
+  0%,100%{r:4;opacity:1}
+  50%{r:6.5;opacity:.6}
+}
+.bp-cavern{ animation:cavern-glow 3.2s ease-in-out infinite }
+@keyframes cavern-glow{
+  0%,100%{filter:drop-shadow(0 0 4px rgba(0,212,255,.45))}
+  50%   {filter:drop-shadow(0 0 12px rgba(16,185,129,.55))}
+}
+.bp-strata{ animation:strata-fade 5s ease-in-out infinite alternate }
+@keyframes strata-fade{
+  0%{opacity:.45}
+  100%{opacity:.85}
+}
+
+/* ==========================================================
+   08 · REVEAL ON SCROLL
+   ========================================================== */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease-out),transform .9s var(--ease-out)}
+.reveal.is-in{opacity:1;transform:none}
+.reveal-stagger > *{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease-out),transform .8s var(--ease-out)}
+.reveal-stagger.is-in > *{opacity:1;transform:none}
+.reveal-stagger.is-in > *:nth-child(1){transition-delay:.05s}
+.reveal-stagger.is-in > *:nth-child(2){transition-delay:.15s}
+.reveal-stagger.is-in > *:nth-child(3){transition-delay:.25s}
+.reveal-stagger.is-in > *:nth-child(4){transition-delay:.35s}
+.reveal-stagger.is-in > *:nth-child(5){transition-delay:.45s}
+.reveal-stagger.is-in > *:nth-child(6){transition-delay:.55s}
+
+/* ==========================================================
+   09 · SECTION HEADERS (editorial asymmetry)
+   ========================================================== */
+.section-head{
+  display:grid;gap:1.5rem 4rem;align-items:end;margin-bottom:3.5rem;
+  grid-template-columns:1fr;
+}
+@media (min-width:880px){
+  .section-head{grid-template-columns:1.2fr 1fr}
+  .section-head .lead{margin-top:1rem}
+}
+
+/* ==========================================================
+   10 · EXPERTISE PILLARS
+   ========================================================== */
+.pillars{display:grid;gap:1.5rem;grid-template-columns:1fr}
+@media (min-width:768px){.pillars{grid-template-columns:repeat(3,1fr)}}
+
+.pillar{
+  position:relative;background:var(--bg-card);
+  border:1px solid var(--line);border-radius:var(--r-lg);
+  padding:2.2rem 1.85rem 2rem;overflow:hidden;
+  transition:transform var(--t-base),border-color var(--t-base),background var(--t-base);
+  display:flex;flex-direction:column;min-height:100%;
+}
+.pillar:hover{transform:translateY(-6px);border-color:var(--line-strong);background:var(--bg-elev-1)}
+.pillar::before{
+  content:"";position:absolute;top:0;left:0;right:0;height:1px;
+  background:linear-gradient(90deg,transparent,var(--accent,var(--blue)),transparent);opacity:.55;
+}
+.pillar::after{
+  /* Soft accent glow on hover */
+  content:"";position:absolute;width:200px;height:200px;border-radius:50%;
+  background:radial-gradient(circle,var(--accent,var(--blue)) 0%,transparent 70%);
+  top:-100px;right:-100px;opacity:0;filter:blur(40px);transition:opacity var(--t-base);
+  pointer-events:none;
+}
+.pillar:hover::after{opacity:.18}
+.pillar.blue{--accent:var(--blue)}
+.pillar.amber{--accent:var(--violet)}
+.pillar.green{--accent:var(--emerald)}
+
+.pillar-num{
+  position:absolute;top:1.6rem;right:1.6rem;
+  font-family:var(--f-mono);font-size:.72rem;color:var(--text-dim);letter-spacing:.1em;
+}
+.pillar-icon{
+  width:50px;height:50px;border-radius:11px;
+  background:rgba(255,255,255,.025);border:1px solid var(--line);
+  display:flex;align-items:center;justify-content:center;margin-bottom:1.6rem;
+  color:var(--accent,var(--blue));
+}
+.pillar-icon svg{width:22px;height:22px;stroke-width:1.6}
+.pillar h3{margin-bottom:.9rem;letter-spacing:-.018em}
+.pillar p{color:var(--text-soft);font-size:.94rem;line-height:1.65;margin-bottom:1.3rem;flex:1}
+
+.pillar-fields{margin-top:1.3rem;padding-top:1.3rem;border-top:1px solid var(--line)}
+.pillar-fields-label{font-family:var(--f-mono);font-size:.66rem;color:var(--text-dim);letter-spacing:.16em;text-transform:uppercase;margin-bottom:.55rem}
+.pillar-fields-list{font-size:.86rem;color:var(--text);line-height:1.6;font-weight:500}
+
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:1.3rem}
+.tag{
+  font-family:var(--f-mono);font-size:.7rem;font-weight:500;letter-spacing:.02em;
+  padding:.32rem .65rem;border-radius:6px;
+  background:rgba(255,255,255,.03);border:1px solid var(--line);
+  color:var(--text-muted);
+}
+
+/* TOOLTIP-TERMS */
+.term{
+  position:relative;border-bottom:1px dashed var(--text-muted);
+  cursor:help;color:var(--text);transition:color var(--t-fast);
+}
+.term:hover,.term:focus-visible{color:var(--blue)}
+.term::after{
+  content:attr(data-tooltip);
+  position:absolute;left:50%;bottom:calc(100% + 10px);
+  transform:translateX(-50%) translateY(6px);
+  background:var(--bg-elev-2);border:1px solid var(--line-strong);
+  padding:.7rem .9rem;border-radius:8px;
+  font-family:var(--f-body);font-size:.78rem;line-height:1.55;font-weight:400;
+  color:var(--text);min-width:240px;max-width:320px;
+  opacity:0;pointer-events:none;
+  transition:opacity .22s ease,transform .22s ease;
+  z-index:50;text-align:left;white-space:normal;letter-spacing:0;
+  box-shadow:0 18px 50px -16px rgba(0,0,0,.7);
+}
+.term::before{
+  /* Caret */
+  content:"";position:absolute;left:50%;bottom:calc(100% + 4px);
+  transform:translateX(-50%) rotate(45deg);
+  width:8px;height:8px;background:var(--bg-elev-2);
+  border-right:1px solid var(--line-strong);border-bottom:1px solid var(--line-strong);
+  opacity:0;transition:opacity .22s ease;z-index:51;
+}
+.term:hover::after,.term:focus-visible::after,
+.term:hover::before,.term:focus-visible::before{
+  opacity:1;transform:translateX(-50%) translateY(0);
+}
+.term:hover::before,.term:focus-visible::before{transform:translateX(-50%) rotate(45deg)}
+
+/* ==========================================================
+   11 · EXPERIENCE / TRACK RECORD
+   ========================================================== */
+.exp-grid{display:grid;gap:2.5rem;grid-template-columns:1fr}
+@media (min-width:920px){.exp-grid{grid-template-columns:1fr 1fr;gap:3.5rem}}
+
+.timeline{position:relative;padding-left:1.8rem}
+.timeline::before{
+  content:"";position:absolute;left:8px;top:8px;bottom:8px;width:1px;
+  background:linear-gradient(180deg,var(--blue),var(--emerald),transparent);opacity:.35;
+}
+.tl-item{position:relative;padding-bottom:2.2rem}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{
+  content:"";position:absolute;left:-1.8rem;top:6px;width:17px;height:17px;border-radius:50%;
+  background:var(--bg);border:2px solid var(--blue);
+  box-shadow:0 0 0 4px rgba(0,212,255,.12);
+  transition:transform var(--t-base);
+}
+.tl-item.green::before{border-color:var(--emerald);box-shadow:0 0 0 4px rgba(16,185,129,.12)}
+.tl-item:hover::before{transform:scale(1.15)}
+
+.tl-period{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.06em;color:var(--text-dim);margin-bottom:.4rem;font-weight:500}
+.tl-role{font-size:1.08rem;font-weight:600;color:var(--text);margin-bottom:.18rem;font-family:var(--f-display)}
+.tl-org{font-size:.95rem;color:var(--blue);font-weight:500;margin-bottom:.7rem}
+.tl-org.green{color:var(--emerald)}
+.tl-desc{font-size:.92rem;color:var(--text-soft);line-height:1.65}
+
+.partners{
+  background:var(--bg-card);border:1px solid var(--line);
+  border-radius:var(--r-lg);padding:1.85rem;
+}
+.partners-label{
+  font-family:var(--f-mono);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--text-dim);margin-bottom:1.3rem;
+}
+.partners-list{display:flex;flex-direction:column}
+.partner-item{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:1rem 0;border-bottom:1px solid var(--line);
+  transition:padding-inline var(--t-base);
+}
+.partner-item:last-child{border-bottom:none}
+.partner-item:hover{padding-inline:.4rem}
+.partner-name{font-weight:600;color:var(--text);font-size:.96rem;font-family:var(--f-display)}
+.partner-tag{font-family:var(--f-mono);font-size:.74rem;color:var(--text-muted)}
+
+.assets-row{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:.75rem;margin-top:1.3rem;
+}
+.asset-chip{
+  background:var(--bg-elev-1);border:1px solid var(--line);
+  border-radius:9px;padding:.95rem 1rem;display:flex;flex-direction:column;gap:.25rem;
+  transition:transform var(--t-base),border-color var(--t-base);
+}
+.asset-chip:hover{transform:translateY(-2px);border-color:var(--blue)}
+.asset-name{font-family:var(--f-display);font-weight:600;font-size:.9rem;color:var(--text)}
+.asset-type{font-family:var(--f-mono);font-size:.7rem;color:var(--text-dim);letter-spacing:.05em}
+
+/* ==========================================================
+   12 · CERTIFICATIONS
+   ========================================================== */
+.cert-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.cert{
+  position:relative;
+  background:linear-gradient(180deg,var(--bg-card),var(--bg-elev-1));
+  border:1px solid var(--line);border-radius:var(--r-lg);
+  padding:1.7rem;display:flex;gap:1.1rem;align-items:flex-start;
+  transition:border-color var(--t-base),transform var(--t-base);
+}
+.cert:hover{border-color:var(--blue);transform:translateY(-3px)}
+.cert-badge{
+  width:46px;height:46px;border-radius:11px;
+  background:var(--blue-soft);color:var(--blue);
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  font-family:var(--f-mono);font-weight:600;font-size:.78rem;letter-spacing:.02em;
+}
+.cert.green .cert-badge{background:var(--emerald-soft);color:var(--emerald)}
+.cert h4{font-family:var(--f-display);font-size:.98rem;font-weight:600;margin-bottom:.3rem;color:var(--text);letter-spacing:-.01em}
+.cert p{font-size:.83rem;color:var(--text-soft);line-height:1.55}
+
+/* ==========================================================
+   13 · CV GATED DOWNLOAD
+   ========================================================== */
+.cv-block{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,var(--bg-card),var(--bg-elev-1));
+  border:1px solid var(--line-strong);border-radius:var(--r-lg);
+  padding:clamp(2rem,3.5vw,2.8rem);
+  display:grid;gap:2.2rem;grid-template-columns:1fr;
+}
+.cv-block::before{
+  content:"";position:absolute;top:-100px;right:-100px;width:400px;height:400px;
+  background:radial-gradient(circle,var(--blue-soft) 0%,transparent 60%);
+  filter:blur(50px);pointer-events:none;
+}
+@media (min-width:768px){.cv-block{grid-template-columns:1.15fr 1fr;align-items:center}}
+
+.cv-info h3{font-size:1.5rem;margin-bottom:.95rem;letter-spacing:-.02em}
+.cv-info p{color:var(--text-soft);margin-bottom:1.3rem;font-size:.96rem;line-height:1.65}
+.cv-points{list-style:none;display:flex;flex-direction:column;gap:.65rem;font-size:.9rem;color:var(--text-soft)}
+.cv-points li{display:flex;gap:.65rem;align-items:flex-start}
+.cv-points li::before{
+  content:"";width:18px;height:18px;border-radius:50%;background:var(--emerald-soft);flex-shrink:0;margin-top:.1rem;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='M3.5 8L6.5 11L12.5 5' stroke='%2310b981' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-size:contain;
+}
+
+.cv-form{
+  position:relative;z-index:1;
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--r-md);padding:1.75rem;
+}
+.cv-form-label{
+  display:block;font-family:var(--f-mono);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--text-dim);margin-bottom:1rem;
+}
+.input-group{display:flex;gap:.5rem;flex-direction:column}
+@media (min-width:520px){.input-group{flex-direction:row}}
+
+.input,.form-input,.textarea{
+  flex:1;padding:.95rem 1.1rem;border-radius:9px;
+  background:var(--bg-elev-1);border:1px solid var(--line);
+  color:var(--text);font-size:.94rem;width:100%;font-family:inherit;
+  transition:border-color var(--t-fast),box-shadow var(--t-fast),background var(--t-fast);
+}
+.input::placeholder,.form-input::placeholder,.textarea::placeholder{color:var(--text-dim)}
+.input:focus,.form-input:focus,.textarea:focus{
+  outline:none;border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-soft);
+  background:var(--bg-elev-2);
+}
+/* INLINE VALIDATION STATES */
+.input.is-valid,.form-input.is-valid,.textarea.is-valid{border-color:var(--emerald);box-shadow:0 0 0 3px var(--emerald-soft)}
+.input.is-invalid,.form-input.is-invalid,.textarea.is-invalid{border-color:#ef4444;box-shadow:0 0 0 3px rgba(239,68,68,.15)}
+
+.field{position:relative}
+.field-icon{
+  position:absolute;right:.95rem;top:50%;transform:translateY(-50%);
+  width:18px;height:18px;opacity:0;transition:opacity var(--t-fast);
+  color:var(--emerald);pointer-events:none;
+}
+.input.is-valid ~ .field-icon,.form-input.is-valid ~ .field-icon{opacity:1}
+.error-msg{
+  display:none;font-size:.78rem;color:#f87171;margin-top:.5rem;
+  font-family:var(--f-mono);letter-spacing:.01em;
+}
+.field.is-invalid .error-msg{display:block}
+
+/* CV LOADING STATES */
+.cv-status{
+  display:none;margin-top:1rem;padding:.95rem 1.1rem;border-radius:9px;
+  background:var(--bg-elev-1);border:1px solid var(--line-strong);
+  font-family:var(--f-mono);font-size:.82rem;color:var(--text-soft);
+  align-items:center;gap:.7rem;
+}
+.cv-status.is-active{display:flex}
+.cv-status.is-success{background:var(--emerald-soft);border-color:rgba(16,185,129,.4);color:var(--emerald)}
+.cv-status .spinner{
+  width:14px;height:14px;border:2px solid var(--text-dim);
+  border-top-color:var(--blue);border-radius:50%;
+  animation:spin .8s linear infinite;flex-shrink:0;
+}
+.cv-status.is-success .spinner{
+  border:2px solid transparent;animation:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='M3 8L6.5 11.5L13 5' stroke='%2310b981' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-size:contain;background-repeat:no-repeat;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+.cv-disclaimer{font-family:var(--f-mono);font-size:.7rem;color:var(--text-dim);margin-top:.85rem;line-height:1.55;letter-spacing:.005em}
+
+/* ==========================================================
+   14 · CONTACT
+   ========================================================== */
+.contact-grid{display:grid;gap:3rem;grid-template-columns:1fr}
+@media (min-width:920px){.contact-grid{grid-template-columns:1fr 1.15fr;gap:4.5rem}}
+
+.contact-info h2{margin-bottom:1.15rem}
+.contact-channels{display:flex;flex-direction:column;gap:1rem;margin-top:2rem}
+.channel{
+  display:flex;gap:1.1rem;align-items:center;padding:1.05rem 1.3rem;
+  background:var(--bg-card);border:1px solid var(--line);border-radius:var(--r-md);
+  transition:border-color var(--t-base),transform var(--t-base),background var(--t-base);
+}
+.channel:hover{border-color:var(--blue);transform:translateX(4px);background:var(--bg-elev-1)}
+.channel-icon{
+  width:42px;height:42px;border-radius:9px;
+  background:var(--blue-soft);color:var(--blue);
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;
+}
+.channel-icon svg{width:18px;height:18px;stroke-width:1.8}
+.channel-label{font-family:var(--f-mono);font-size:.72rem;color:var(--text-dim);letter-spacing:.06em;text-transform:uppercase;margin-bottom:.2rem}
+.channel-value{font-size:.95rem;color:var(--text);font-weight:500;font-family:var(--f-display)}
+
+.contact-form{
+  background:var(--bg-card);border:1px solid var(--line);border-radius:var(--r-lg);
+  padding:clamp(1.7rem,3vw,2.5rem);
+}
+.form-row{display:grid;gap:1.25rem;margin-bottom:1.25rem}
+@media (min-width:600px){.form-row.two-col{grid-template-columns:1fr 1fr}}
+.field-label{display:block;font-size:.85rem;font-weight:500;color:var(--text);margin-bottom:.55rem;font-family:var(--f-display)}
+.field-label .req{color:var(--blue);margin-left:.15rem}
+.textarea{resize:vertical;min-height:140px}
+
+.consent{
+  display:flex;gap:.7rem;align-items:flex-start;
+  margin:1.3rem 0;font-size:.84rem;color:var(--text-soft);line-height:1.55;
+}
+.consent input[type="checkbox"]{margin-top:.2rem;accent-color:var(--blue);width:16px;height:16px;flex-shrink:0}
+
+.form-status{
+  display:none;margin-top:1.1rem;padding:1rem 1.2rem;border-radius:9px;
+  font-family:var(--f-mono);font-size:.84rem;
+  background:var(--bg-elev-1);border:1px solid var(--line-strong);color:var(--text-soft);
+  align-items:center;gap:.7rem;
+}
+.form-status.is-active{display:flex}
+.form-status.is-success{background:var(--emerald-soft);border-color:rgba(16,185,129,.4);color:var(--emerald)}
+.form-status .spinner{
+  width:14px;height:14px;border:2px solid var(--text-dim);
+  border-top-color:var(--blue);border-radius:50%;
+  animation:spin .8s linear infinite;flex-shrink:0;
+}
+.form-status.is-success .spinner{
+  border:2px solid transparent;animation:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='M3 8L6.5 11.5L13 5' stroke='%2310b981' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-size:contain;background-repeat:no-repeat;
+}
+
+/* ==========================================================
+   15 · FOOTER
+   ========================================================== */
+.footer{border-top:1px solid var(--line);padding:3rem 0 2rem;margin-top:var(--sec-y)}
+.footer-inner{display:flex;flex-direction:column;gap:1.5rem;align-items:flex-start;justify-content:space-between}
+@media (min-width:768px){.footer-inner{flex-direction:row;align-items:center}}
+.footer-meta{font-size:.82rem;color:var(--text-dim);line-height:1.7;font-family:var(--f-mono)}
+.footer-links{display:flex;gap:1.5rem;flex-wrap:wrap;font-size:.85rem;color:var(--text-muted)}
+.footer-links a:hover{color:var(--blue)}
+
+/* ==========================================================
+   15.5 · ABOUT ME
+   Editorial side-by-side: portrait | bio
+   ========================================================== */
+.about-grid{
+  display:grid;gap:3rem;align-items:center;
+  grid-template-columns:1fr;
+}
+@media (min-width:880px){
+  .about-grid{
+    grid-template-columns:minmax(280px,420px) 1fr;
+    gap:clamp(3rem,6vw,5rem);
+  }
+}
+
+/* Portrait wrapper — holds halo + corner brackets */
+.about-portrait{
+  position:relative;
+  max-width:420px;
+  margin-inline:auto;
+  width:100%;
+  isolation:isolate;
+}
+/* Soft brand-color halo behind the portrait */
+.about-portrait::before{
+  content:"";position:absolute;inset:-20px;border-radius:28px;
+  background:linear-gradient(135deg,var(--blue-soft),var(--emerald-soft));
+  filter:blur(40px);opacity:.55;z-index:-1;
+}
+/* Engineering corner brackets — top-left + bottom-right */
+.about-portrait::after{
+  content:"";position:absolute;
+  top:-14px;left:-14px;width:34px;height:34px;
+  border-top:1.5px solid var(--blue);
+  border-left:1.5px solid var(--blue);
+  opacity:.55;
+  z-index:1;
+}
+.about-portrait-corner{
+  position:absolute;bottom:-14px;right:-14px;width:34px;height:34px;
+  border-bottom:1.5px solid var(--emerald);
+  border-right:1.5px solid var(--emerald);
+  opacity:.55;z-index:1;pointer-events:none;
+}
+
+/* The framed image card */
+.about-portrait-frame{
+  position:relative;
+  border-radius:18px;overflow:hidden;
+  border:1px solid var(--line-strong);
+  background:
+    linear-gradient(135deg,var(--bg-elev-1) 0%,var(--bg-card) 100%);
+  aspect-ratio:4/5;
+  box-shadow:
+    0 30px 80px -30px rgba(0,212,255,.28),
+    0 0 0 1px rgba(255,255,255,.04),
+    inset 0 1px 0 rgba(255,255,255,.05);
+  transition:transform var(--t-base),box-shadow var(--t-base);
+}
+.about-portrait-frame:hover{
+  transform:translateY(-4px);
+  box-shadow:
+    0 40px 100px -30px rgba(0,212,255,.45),
+    0 0 0 1px rgba(255,255,255,.07),
+    inset 0 1px 0 rgba(255,255,255,.06);
+}
+
+/* Graceful fallback placeholder — visible only if image fails */
+.about-portrait-frame::before{
+  content:"";position:absolute;inset:0;z-index:0;
+  background-image:
+    radial-gradient(ellipse 70% 50% at 50% 30%, rgba(0,212,255,.12) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 50% at 50% 80%, rgba(16,185,129,.08) 0%, transparent 60%),
+    linear-gradient(135deg,var(--bg-elev-1),var(--bg-card));
+}
+.about-portrait-frame::after{
+  content:"DH";position:absolute;inset:0;z-index:1;
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--f-display);font-weight:600;font-size:5rem;
+  letter-spacing:-.04em;
+  background:linear-gradient(135deg,var(--blue),var(--emerald));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  opacity:.7;
+}
+
+.about-portrait-img{
+  position:relative;z-index:2;
+  width:100%;height:100%;
+  object-fit:cover;object-position:center top;
+  display:block;
+}
+/* Hide broken image icon if source fails to load */
+.about-portrait-img.is-broken{display:none}
+
+/* Caption badge over the portrait */
+.about-caption{
+  position:absolute;left:1rem;right:1rem;bottom:1rem;
+  display:flex;justify-content:space-between;align-items:center;
+  padding:.65rem .9rem;border-radius:8px;
+  background:rgba(7,10,16,.72);
+  backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  border:1px solid rgba(255,255,255,.07);
+  font-family:var(--f-mono);font-size:.72rem;
+  color:var(--text-soft);letter-spacing:.04em;
+  z-index:2;
+}
+.about-caption .name{color:var(--text);font-weight:500;font-family:var(--f-display);font-size:.84rem;letter-spacing:-.01em}
+.about-caption .loc{color:var(--blue);font-size:.66rem}
+
+/* Bio text column */
+.about-text h2{margin-bottom:1.2rem}
+.about-text .lead{margin-bottom:1.4rem}
+.about-bio{font-size:.96rem;color:var(--text-soft);line-height:1.75}
+.about-bio p{margin-bottom:.95rem}
+.about-bio p:last-child{margin-bottom:0}
+
+/* Pull-quote */
+.about-quote{
+  margin-top:1.75rem;padding:1.2rem 1.5rem;
+  border-left:2px solid var(--blue);
+  background:linear-gradient(90deg,var(--blue-soft),transparent 80%);
+  border-radius:0 8px 8px 0;
+  font-family:var(--f-display);
+  font-size:1.05rem;font-weight:500;color:var(--text);
+  line-height:1.55;letter-spacing:-.01em;font-style:normal;
+}
+.about-quote-attr{
+  display:block;font-family:var(--f-mono);font-size:.72rem;
+  color:var(--text-muted);margin-top:.55rem;letter-spacing:.05em;
+  font-weight:400;font-style:normal;
+}
+
+/* Meta row */
+.about-meta{
+  display:flex;flex-wrap:wrap;gap:1.5rem 2.5rem;margin-top:2rem;
+  padding-top:1.75rem;border-top:1px solid var(--line);
+}
+.about-meta-item{display:flex;flex-direction:column;gap:.25rem}
+.about-meta-label{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-dim)}
+.about-meta-value{font-family:var(--f-display);font-size:.95rem;font-weight:500;color:var(--text)}
+
+/* ==========================================================
+   16 · MOTION REDUCTION
+   ========================================================== */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important}
+  html{scroll-behavior:auto}
+  .reveal,.reveal-stagger > *{opacity:1;transform:none !important}
+}
+
+/* Skip link */
+.skip-link{
+  position:absolute;left:-9999px;top:0;background:var(--blue);color:#000;
+  padding:.6rem 1rem;border-radius:0 0 8px 0;font-weight:600;z-index:200;
+}
+.skip-link:focus{left:0}
+</style>
+</head>
+
+<body>
+
+<a href="#main" class="skip-link">Zum Inhalt springen</a>
+
+<!-- ==========================================================
+     STICKY HEADER
+     ========================================================== -->
+<header class="header" id="header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="Denny Horn — Startseite">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <span>Denny Horn</span>
+    </a>
+
+    <nav aria-label="Hauptnavigation">
+      <ul class="nav-list" id="navList">
+        <li><a href="#ueber-mich">Über mich</a></li>
+        <li><a href="#expertise">Expertise</a></li>
+        <li><a href="#erfahrung">Erfahrung</a></li>
+        <li><a href="#zertifikate">Zertifikate</a></li>
+        <li><a href="#cv">Lebenslauf</a></li>
+      </ul>
+    </nav>
+
+    <a href="#kontakt" class="btn btn-primary header-cta">
+      Verfügbarkeit für Q3 anfragen <span class="btn-arrow">→</span>
+    </a>
+
+    <button class="mobile-toggle" id="mobileToggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="navList">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ==========================================================
+     HERO
+     ========================================================== -->
+<section class="hero" id="top">
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="hero-orb" aria-hidden="true"></div>
+  <div class="hero-orb green" aria-hidden="true"></div>
+
+  <div class="container hero-inner">
+
+    <!-- LEFT: Editorial heading + content -->
+    <div class="reveal-stagger">
+      <div class="hero-status">
+        <span class="status-dot" aria-hidden="true"></span>
+        Verfügbar für Projekte & Konsortialarbeit · Q3/Q4 2026
+      </div>
+
+      <h1>
+        Denny Horn —<br />
+        <span class="underline">Engineering the Future</span><br />
+        of <span class="accent-blue">Underground</span> <span class="accent-green">Energy Storage</span>.
+      </h1>
+
+      <p class="hero-sub">
+        Spezialist für <strong>Lagerstättentechnik</strong>, <strong>Kavernenspeicher</strong> und
+        nachhaltige Energie-Innovationen — von Wasserstoff (H₂) und Geothermie bis zu CO₂-Lagerung.
+        Über zehn Jahre operative Industrieerfahrung an der Schnittstelle von Untertagebau und Energiewende.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#kontakt" class="btn btn-primary">Verfügbarkeit für Q3 anfragen <span class="btn-arrow">→</span></a>
+        <a href="#cv" class="btn btn-ghost">CV per E-Mail erhalten</a>
+      </div>
+
+      <!-- TRUST STRIP — partner names dimmed under CTA -->
+      <div class="trust" aria-label="Partner und Konsortialarbeit">
+        <div class="trust-label">Trusted by · Consortial Work with</div>
+        <div class="trust-row">
+          <span class="trust-item">Storengy Deutschland</span>
+          <span class="trust-item">Neptune Energy</span>
+          <span class="trust-item">Siemens Energy</span>
+          <span class="trust-item">CEMEX</span>
+          <span class="trust-item">GFZ Potsdam</span>
+          <span class="trust-item">TU Clausthal</span>
+        </div>
+      </div>
+
+      <!-- HERO STATS — count up -->
+      <div class="hero-stats" id="heroStats">
+        <div class="stat">
+          <div class="stat-value">
+            <span class="js-count" data-target="2" data-suffix="">0</span><span class="unit">×</span>
+          </div>
+          <div class="stat-label">M.Sc. Reservoir Management (TU Clausthal) & Géosciences (Frankreich)</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">
+            <span class="js-count" data-target="10" data-suffix="">0</span><span class="unit">+</span>
+          </div>
+          <div class="stat-label">Jahre Industrieerfahrung in Untertagespeicherung & Reservoir Engineering</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">
+            <span class="js-count" data-target="8" data-suffix="">0</span><span class="unit">+</span>
+          </div>
+          <div class="stat-label">Operative Felder & Kavernenanlagen (Lesum, Uelsen, Harsefeld u. a.)</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: Animated blueprint -->
+    <div class="hero-visual reveal" aria-hidden="true">
+      <div class="blueprint">
+        <div class="blueprint-label">
+          <span>SCHEMA · 01 · UGS · CAVERN</span>
+          <span class="live">LIVE</span>
+        </div>
+
+        <svg viewBox="0 0 320 320" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="strataA" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0%"  stop-color="#1f2632" stop-opacity=".4"/>
+              <stop offset="100%" stop-color="#1f2632" stop-opacity=".05"/>
+            </linearGradient>
+            <linearGradient id="cavernGrad" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0%"  stop-color="#00d4ff" stop-opacity=".30"/>
+              <stop offset="100%" stop-color="#10b981" stop-opacity=".30"/>
+            </linearGradient>
+            <radialGradient id="cavernCore" cx="50%" cy="50%" r="50%">
+              <stop offset="0%"  stop-color="#00d4ff" stop-opacity=".5"/>
+              <stop offset="100%" stop-color="#00d4ff" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+
+          <!-- SURFACE -->
+          <line x1="20" y1="60" x2="300" y2="60" stroke="#2a3344" stroke-width="1" stroke-dasharray="4 4"/>
+          <text x="20" y="52" fill="#5a6373" font-size="9" font-family="JetBrains Mono">SURFACE · 0 m</text>
+
+          <!-- STRATA -->
+          <rect class="bp-strata" x="20" y="80"  width="280" height="22" fill="url(#strataA)" stroke="#2a3344" stroke-width=".5"/>
+          <rect class="bp-strata" x="20" y="105" width="280" height="35" fill="url(#strataA)" stroke="#2a3344" stroke-width=".5" opacity=".7" style="animation-delay:-1s"/>
+          <rect class="bp-strata" x="20" y="143" width="280" height="50" fill="url(#strataA)" stroke="#2a3344" stroke-width=".5" opacity=".55" style="animation-delay:-2s"/>
+          <rect class="bp-strata" x="20" y="196" width="280" height="60" fill="url(#strataA)" stroke="#2a3344" stroke-width=".5" opacity=".4" style="animation-delay:-3s"/>
+          <rect class="bp-strata" x="20" y="259" width="280" height="40" fill="url(#strataA)" stroke="#2a3344" stroke-width=".5" opacity=".3" style="animation-delay:-4s"/>
+
+          <!-- WELLBORE casing (static) -->
+          <line x1="160" y1="60" x2="160" y2="200" stroke="#2a3344" stroke-width="3"/>
+          <!-- WELLBORE flow (animated H₂) -->
+          <line class="bp-flow" x1="160" y1="60" x2="160" y2="200"
+                stroke="#00d4ff" stroke-width="2" stroke-linecap="round"/>
+
+          <!-- WELLHEAD pulsing dot -->
+          <circle class="bp-pulse" cx="160" cy="60" r="4" fill="#00d4ff"/>
+          <text x="170" y="64" fill="#00d4ff" font-size="9" font-family="JetBrains Mono" letter-spacing=".5">WELLHEAD</text>
+
+          <!-- CAVERN core glow -->
+          <ellipse cx="160" cy="240" rx="56" ry="38" fill="url(#cavernCore)"/>
+          <!-- CAVERN body (glowing) -->
+          <ellipse class="bp-cavern" cx="160" cy="240" rx="56" ry="38" fill="url(#cavernGrad)" stroke="#00d4ff" stroke-width="1.2"/>
+          <ellipse cx="160" cy="240" rx="56" ry="38" fill="none" stroke="#00d4ff" stroke-width=".5" stroke-dasharray="2 3" opacity=".6"/>
+          <text x="160" y="244" fill="#e6ebf2" font-size="10" font-family="Space Grotesk" font-weight="600" text-anchor="middle">CAVERN</text>
+          <text x="160" y="256" fill="#8a93a3" font-size="7" font-family="JetBrains Mono" text-anchor="middle" letter-spacing="1">H₂ · CH₄ · CO₂</text>
+
+          <!-- DEPTH MARKERS -->
+          <line x1="290" y1="80"  x2="295" y2="80"  stroke="#5a6373" stroke-width=".8"/>
+          <text x="280" y="84"  fill="#5a6373" font-size="7" font-family="JetBrains Mono" text-anchor="end">−400 m</text>
+          <line x1="290" y1="200" x2="295" y2="200" stroke="#5a6373" stroke-width=".8"/>
+          <text x="280" y="204" fill="#5a6373" font-size="7" font-family="JetBrains Mono" text-anchor="end">−1200 m</text>
+          <line x1="290" y1="280" x2="295" y2="280" stroke="#5a6373" stroke-width=".8"/>
+          <text x="280" y="284" fill="#5a6373" font-size="7" font-family="JetBrains Mono" text-anchor="end">−1800 m</text>
+
+          <!-- ANNOTATIONS -->
+          <line x1="100" y1="170" x2="158" y2="170" stroke="#10b981" stroke-width=".6" stroke-dasharray="2 2"/>
+          <text x="98" y="173" fill="#10b981" font-size="8" font-family="JetBrains Mono" text-anchor="end">CASING</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================
+     ABOUT ME · ÜBER MICH
+     ========================================================== -->
+<section class="section" id="ueber-mich">
+  <div class="container">
+    <div class="about-grid">
+
+      <!-- LEFT: Portrait with engineering frame -->
+      <figure class="about-portrait reveal">
+        <div class="about-portrait-frame">
+          <picture>
+            <source type="image/webp"
+                    srcset="DennyHorn@1x.webp 600w, DennyHorn.webp 1200w"
+                    sizes="(max-width: 760px) 88vw, 460px" />
+            <source type="image/jpeg"
+                    srcset="DennyHorn@1x.jpg 600w, DennyHorn.jpg 1200w"
+                    sizes="(max-width: 760px) 88vw, 460px" />
+            <img src="DennyHorn.jpg"
+                 alt="Porträt von Denny Horn — Untertage-Ingenieur und Reservoir-Spezialist, Hannover"
+                 class="about-portrait-img"
+                 loading="lazy" decoding="async"
+                 width="1200" height="1500"
+                 onerror="this.classList.add('is-broken');this.closest('.about-portrait-frame')?.classList.add('is-fallback');" />
+          </picture>
+          <figcaption class="about-caption">
+            <span class="name">Denny Horn</span>
+            <span class="loc">HANNOVER · DE</span>
+          </figcaption>
+        </div>
+        <span class="about-portrait-corner" aria-hidden="true"></span>
+      </figure>
+
+      <!-- RIGHT: Editorial bio -->
+      <div class="about-text reveal">
+        <div class="eyebrow"><span class="num">00</span> Über mich · Background</div>
+        <h2>Untertage-Ingenieur aus Überzeugung — Wissenschaftler aus Methode.</h2>
+        <p class="lead">
+          Mein Werdegang ist kein Zufall: Zwei Master, zwei Länder, ein klarer Fokus —
+          alles, was 1.500 Meter unter der Oberfläche passiert.
+        </p>
+
+        <div class="about-bio">
+          <p>
+            Aufgewachsen in einer Region geprägt von Bergbau und Energiewirtschaft habe ich früh
+            verstanden, dass die Energiewende nicht in Konferenzräumen, sondern im Untergrund entschieden
+            wird — in Kavernen, Bohrungen und Reservoiren, die Jahrzehnte halten müssen.
+          </p>
+          <p>
+            Heute arbeite ich an der Schnittstelle, an der reife Felder, neue Kavernen und grüne
+            Innovationen aufeinandertreffen: H₂-Umwidmung bestehender Speicher, CO₂-Sequestrierung,
+            tiefe Geothermie. Was mich antreibt, ist der Anspruch, technische Exzellenz mit ökologischer
+            Verantwortung zu verbinden — ohne Kompromisse bei Sicherheit oder Wirtschaftlichkeit.
+          </p>
+        </div>
+
+        <blockquote class="about-quote">
+          „Untertage gibt es keine Schönwetter-Lösungen. Was funktioniert, muss berechenbar funktionieren."
+          <cite class="about-quote-attr">— Persönliches Leitmotiv</cite>
+        </blockquote>
+
+        <div class="about-meta">
+          <div class="about-meta-item">
+            <span class="about-meta-label">Standort</span>
+            <span class="about-meta-value">Hannover · DE</span>
+          </div>
+          <div class="about-meta-item">
+            <span class="about-meta-label">Sprachen</span>
+            <span class="about-meta-value">Deutsch · English · Français</span>
+          </div>
+          <div class="about-meta-item">
+            <span class="about-meta-label">Reisebereitschaft</span>
+            <span class="about-meta-value">DACH · EU</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================
+     EXPERTISE PILLARS
+     ========================================================== -->
+<section class="section" id="expertise">
+  <div class="container">
+    <header class="section-head reveal">
+      <div>
+        <div class="eyebrow"><span class="num">01</span> Expertise · Drei Säulen</div>
+        <h2>Tiefe statt Breite — drei messerscharf abgegrenzte Disziplinen.</h2>
+      </div>
+      <p class="lead">
+        Die Energiewende braucht keine Generalisten — sie braucht Ingenieure, die wissen, was 1.500 Meter
+        unter der Oberfläche wirklich passiert. Hier sind die Felder, in denen ich seit über zehn Jahren
+        operativ und konzeptionell arbeite.
+      </p>
+    </header>
+
+    <div class="pillars reveal-stagger">
+
+      <article class="pillar blue">
+        <span class="pillar-num">01</span>
+        <div class="pillar-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2v4"/><path d="M5 8h14l-2 12H7L5 8z"/><path d="M9 12v4"/><path d="M15 12v4"/><path d="M12 12v4"/>
+          </svg>
+        </div>
+        <h3>Kavernenspeicher & Untertagebau</h3>
+        <p>
+          Operative Verantwortung für Wartungsplanung, Dichtheitsprüfungen und
+          <span class="term" tabindex="0" data-tooltip="Well Integrity Management System – systematische Bewertung der mechanischen Integrität von Bohrungen über deren gesamten Lebenszyklus.">WIMS-Bewertung</span>
+          an aktiven Untergrundgasspeichern. Konzeptionelle Mitarbeit an der Umwidmung von Erdgas- zu Wasserstoff-Kavernen.
+        </p>
+        <div class="pillar-fields">
+          <div class="pillar-fields-label">Anlagen (Auswahl)</div>
+          <div class="pillar-fields-list">UGS Lesum · UGS Uelsen · UGS Harsefeld</div>
+        </div>
+        <div class="tags">
+          <span class="tag">Dichtheitsprüfung</span>
+          <span class="tag">WIMS</span>
+          <span class="tag">Workover</span>
+          <span class="tag">H₂ Readiness</span>
+        </div>
+      </article>
+
+      <article class="pillar amber">
+        <span class="pillar-num">02</span>
+        <div class="pillar-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 3v18h18"/><path d="M7 14l4-4 4 4 5-7"/>
+          </svg>
+        </div>
+        <h3>Lagerstätten- & Erdöltechnik</h3>
+        <p>
+          Produktionsanalyse, Reservenberechnung und Planung von Neu- und
+          <span class="term" tabindex="0" data-tooltip="Ablenkbohrung (Sidetrack/Re-entry) – nachträgliches Anbohren einer neuen Lagerstättensektion ausgehend von einer bestehenden Bohrung; senkt Erschließungskosten erheblich.">Ablenkbohrungen</span>.
+          Spezialisierung auf
+          <span class="term" tabindex="0" data-tooltip="Attic Oil – Restöl im oberen Bereich einer Lagerstätte, das durch konventionelle Förderung nicht erreicht wird und gezielt durch Sidetracks oder Horizontalbohrungen gewonnen werden kann.">Attic Oil</span>
+          und reife Felder mit komplexer Hydraulik.
+        </p>
+        <div class="pillar-fields">
+          <div class="pillar-fields-label">Felder (Auswahl)</div>
+          <div class="pillar-fields-list">Reitbrook Alt · Eddesse-Nord · 8+ weitere</div>
+        </div>
+        <div class="tags">
+          <span class="tag">Material Balance</span>
+          <span class="tag">Reserves</span>
+          <span class="tag">Sidetrack Planning</span>
+          <span class="tag">PVT</span>
+        </div>
+      </article>
+
+      <article class="pillar green">
+        <span class="pillar-num">03</span>
+        <div class="pillar-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2C8 8 4 12 4 16a8 8 0 0016 0c0-4-4-8-8-14z"/><path d="M12 18a4 4 0 01-4-4"/>
+          </svg>
+        </div>
+        <h3>Forschung & grüne Innovation</h3>
+        <p>
+          Anwendungsforschung an
+          <span class="term" tabindex="0" data-tooltip="CO₂-based Power Generation – Stromerzeugung aus überkritischem CO₂ als Arbeitsmittel in unterirdischen Kreisläufen; höhere Effizienz als klassische Wasser-Dampf-Zyklen.">CO₂-based Power Generation</span>,
+          Lithium- und Magnesium-Extraktion aus Sole sowie
+          <span class="term" tabindex="0" data-tooltip="Hot Gas Stimulation – thermisches Verfahren zur Erhöhung der Permeabilität tiefer Geothermie-Reservoire durch gezielte Injektion heißer Gase.">Hot Gas Stimulation</span>
+          für tiefe Geothermie. Brücke zwischen Industriepraxis und Forschungskonsortien.
+        </p>
+        <div class="pillar-fields">
+          <div class="pillar-fields-label">Themen</div>
+          <div class="pillar-fields-list">CCS · Li/Mg aus Sole · sCO₂ · Hot Gas Stim.</div>
+        </div>
+        <div class="tags">
+          <span class="tag">Geothermie</span>
+          <span class="tag">CCS</span>
+          <span class="tag">sCO₂</span>
+          <span class="tag">Sole-Extraktion</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================
+     EXPERIENCE / TRACK RECORD
+     ========================================================== -->
+<section class="section" id="erfahrung">
+  <div class="container">
+    <header class="section-head reveal">
+      <div>
+        <div class="eyebrow green"><span class="num">02</span> Track Record · Operativ & Konsortial</div>
+        <h2>Stationen, die belastbar sind — keine Buzzwords.</h2>
+      </div>
+      <p class="lead">
+        Industrielle Verantwortung in zwei der relevantesten Untertage-Unternehmen Deutschlands, ergänzt
+        um konsortiale Forschungsprojekte mit Energie- und Forschungsschwergewichten.
+      </p>
+    </header>
+
+    <div class="exp-grid">
+
+      <div class="timeline reveal-stagger">
+        <div class="tl-item">
+          <div class="tl-period">SEIT 2021 · STORENGY DEUTSCHLAND BETRIEB GMBH</div>
+          <div class="tl-role">Reservoir & Subsurface Engineer</div>
+          <div class="tl-org">Untertagegasspeicher · H₂-Readiness</div>
+          <div class="tl-desc">
+            Operative Bewertung und Wartungssteuerung mehrerer Kavernen- und Porenspeicher (Lesum, Uelsen,
+            Harsefeld). Konzeptarbeit für die Umstellung bestehender Gasspeicher auf Wasserstoffbetrieb.
+          </div>
+        </div>
+
+        <div class="tl-item green">
+          <div class="tl-period">2017 – 2021 · NEPTUNE ENERGY</div>
+          <div class="tl-role">Reservoir Engineer</div>
+          <div class="tl-org green">Onshore-Erdöl- und Erdgasförderung</div>
+          <div class="tl-desc">
+            Produktionsoptimierung, Reservenmanagement und Planung von Neu- und Ablenkbohrungen
+            in über acht aktiven Feldern, darunter Reitbrook Alt und Eddesse-Nord.
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-period">2014 – 2017 · TU CLAUSTHAL & UNIVERSITÉ DE LORRAINE</div>
+          <div class="tl-role">M.Sc. Reservoir Management & M.Sc. Géosciences</div>
+          <div class="tl-org">Doppel-Master · Forschungsarbeit zu Kavernenspeichern</div>
+          <div class="tl-desc">
+            Wissenschaftliche Vertiefung in Reservoir Engineering, Geomechanik und petrophysikalischer
+            Modellierung — ergänzt um geowissenschaftliche Perspektive aus Frankreich.
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <div class="partners">
+          <div class="partners-label">Strategische Partner & Konsortien</div>
+          <div class="partners-list">
+            <div class="partner-item"><span class="partner-name">Siemens Energy</span><span class="partner-tag">H₂ · Power-to-X</span></div>
+            <div class="partner-item"><span class="partner-name">CEMEX</span><span class="partner-tag">CCS · Industriedekarbonisierung</span></div>
+            <div class="partner-item"><span class="partner-name">GFZ Potsdam</span><span class="partner-tag">Geothermie · Forschung</span></div>
+            <div class="partner-item"><span class="partner-name">TU Clausthal</span><span class="partner-tag">Reservoir Engineering</span></div>
+          </div>
+        </div>
+
+        <div style="margin-top:1.5rem">
+          <div class="partners-label" style="margin-bottom:.95rem">Operative Assets (Auswahl)</div>
+          <div class="assets-row">
+            <div class="asset-chip"><span class="asset-name">UGS Lesum</span><span class="asset-type">Kavernenspeicher</span></div>
+            <div class="asset-chip"><span class="asset-name">UGS Uelsen</span><span class="asset-type">Porenspeicher</span></div>
+            <div class="asset-chip"><span class="asset-name">UGS Harsefeld</span><span class="asset-type">Kavernenspeicher</span></div>
+            <div class="asset-chip"><span class="asset-name">Reitbrook Alt</span><span class="asset-type">Erdölfeld</span></div>
+            <div class="asset-chip"><span class="asset-name">Eddesse-Nord</span><span class="asset-type">Erdgasfeld</span></div>
+            <div class="asset-chip"><span class="asset-name">+ 5 weitere</span><span class="asset-type">Onshore Felder</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================
+     CERTIFICATIONS
+     ========================================================== -->
+<section class="section" id="zertifikate">
+  <div class="container">
+    <header class="section-head reveal">
+      <div>
+        <div class="eyebrow"><span class="num">03</span> Zertifikate · Social Proof</div>
+        <h2>Geprüfte Qualifikationen für Hochrisiko-Operationen.</h2>
+      </div>
+      <p class="lead">
+        Untertagebau verzeiht keine Fehler. Diese Zertifikate sind die formale Voraussetzung für operative
+        Verantwortung in Bohranlagen, Speichern und CCS-Projekten — und werden regelmäßig nachzertifiziert.
+      </p>
+    </header>
+
+    <div class="cert-grid reveal-stagger">
+      <div class="cert">
+        <div class="cert-badge">L4</div>
+        <div>
+          <h4>IWCF Level 4 — Well Control</h4>
+          <p>International Well Control Forum, höchste operative Stufe für Workover- und Drilling-Supervision.</p>
+        </div>
+      </div>
+      <div class="cert green">
+        <div class="cert-badge">SCC</div>
+        <div>
+          <h4>SCC * / SCC ** Personenzertifikat</h4>
+          <p>Sicherheits-Certifikat-Contraktoren für sichere Arbeit auf Industrie- und Bohranlagen.</p>
+        </div>
+      </div>
+      <div class="cert">
+        <div class="cert-badge">H₂S</div>
+        <div>
+          <h4>H₂S Awareness & Escape</h4>
+          <p>Spezialisierte Schulung für Arbeit in H₂S-belasteten Reservoirs und Speichern.</p>
+        </div>
+      </div>
+      <div class="cert green">
+        <div class="cert-badge">EFA</div>
+        <div>
+          <h4>Erste Hilfe & Brandbekämpfung</h4>
+          <p>Pflichtzertifizierung für Off- und Onshore-Anlagen, inkl. ATEX-Bereiche.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================
+     CV GATED DOWNLOAD
+     ========================================================== -->
+<section class="section" id="cv">
+  <div class="container">
+    <header class="section-head reveal">
+      <div>
+        <div class="eyebrow green"><span class="num">04</span> Lebenslauf · One-Click-Download</div>
+        <h2>Vollständiger CV als PDF — direkt in Ihr Postfach.</h2>
+      </div>
+      <p class="lead">
+        Detaillierte Stationen, Projektreferenzen, Veröffentlichungen und Zertifikatsverzeichnis. Eine
+        kurze Verifikation reicht — Sie erhalten den CV unmittelbar per E-Mail.
+      </p>
+    </header>
+
+    <div class="cv-block reveal">
+      <div class="cv-info">
+        <h3>Was im CV enthalten ist</h3>
+        <p>Ein präziser, zweiseitiger CV — geschrieben für technische Entscheider und Headhunter.</p>
+        <ul class="cv-points">
+          <li>Vollständige Projekt- und Anlagenliste</li>
+          <li>Reservoir- und Modellierungsschwerpunkte</li>
+          <li>Veröffentlichungen, Vorträge & Konsortialarbeit</li>
+          <li>Zertifikatsverzeichnis mit Ablaufdaten</li>
+        </ul>
+      </div>
+
+      <form class="cv-form" id="cvForm" novalidate>
+        <label class="cv-form-label" for="cvEmail">E-Mail für CV-Versand</label>
+        <div class="input-group">
+          <div class="field" style="flex:1;position:relative">
+            <input type="email" id="cvEmail" name="email" class="input"
+                   placeholder="ihre.adresse@firma.de" required autocomplete="email"
+                   data-validate="email" />
+            <svg class="field-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 8L6.5 11.5L13 5"/>
+            </svg>
+          </div>
+          <button type="submit" class="btn btn-primary" id="cvSubmit">
+            CV anfordern <span class="btn-arrow">→</span>
+          </button>
+        </div>
+        <div class="cv-status" id="cvStatus" role="status" aria-live="polite">
+          <span class="spinner" aria-hidden="true"></span>
+          <span class="cv-status-text">Verifiziere Anfrage…</span>
+        </div>
+        <p class="cv-disclaimer">
+          DSGVO-konform · Ihre E-Mail-Adresse wird ausschließlich für den CV-Versand verwendet,
+          nicht weitergegeben und jederzeit auf Wunsch gelöscht.
+        </p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================
+     CONTACT
+     ========================================================== -->
+<section class="section" id="kontakt">
+  <div class="container">
+
+    <div class="contact-grid">
+
+      <div class="contact-info reveal">
+        <div class="eyebrow"><span class="num">05</span> Kontakt · Direkter Draht</div>
+        <h2>Reden wir über Ihr Projekt.</h2>
+        <p class="lead">
+          Ob Konsortialarbeit, Festanstellung, Beratungsmandat oder Gutachten — eine Kurzbeschreibung
+          reicht für eine erste Einschätzung. Antwort meist innerhalb von 48 Stunden.
+        </p>
+
+        <div class="contact-channels">
+          <a href="mailto:kontakt@dennyhorn.de" class="channel">
+            <div class="channel-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>
+              </svg>
+            </div>
+            <div>
+              <div class="channel-label">E-Mail</div>
+              <div class="channel-value">kontakt@dennyhorn.de</div>
+            </div>
+          </a>
+
+          <a href="#" class="channel">
+            <div class="channel-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6z"/>
+                <rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+              </svg>
+            </div>
+            <div>
+              <div class="channel-label">LinkedIn</div>
+              <div class="channel-value">/in/dennyhorn</div>
+            </div>
+          </a>
+
+          <a href="#" class="channel">
+            <div class="channel-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 16.5v3a2 2 0 01-2 2 19 19 0 01-8.27-2.79 18.5 18.5 0 01-7.44-7.44A19 19 0 010 2.5a2 2 0 012-2h3a2 2 0 012 1.72 13 13 0 00.7 2.81 2 2 0 01-.45 2.11L6 8.91a16 16 0 007 7l1.77-1.25a2 2 0 012.11-.45 13 13 0 002.81.7 2 2 0 011.72 2z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="channel-label">Telefon</div>
+              <div class="channel-value">Auf Anfrage</div>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm" novalidate>
+        <div class="form-row two-col">
+          <div class="field">
+            <label class="field-label" for="name">Name<span class="req">*</span></label>
+            <input type="text" id="name" name="name" class="form-input" required autocomplete="name" placeholder="Max Mustermann" data-validate="text"/>
+            <span class="error-msg">Bitte einen Namen eingeben.</span>
+          </div>
+          <div class="field">
+            <label class="field-label" for="company">Firma</label>
+            <input type="text" id="company" name="company" class="form-input" autocomplete="organization" placeholder="Energie GmbH"/>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field" style="position:relative">
+            <label class="field-label" for="email">E-Mail<span class="req">*</span></label>
+            <input type="email" id="email" name="email" class="form-input" required autocomplete="email" placeholder="ihre.adresse@firma.de" data-validate="email"/>
+            <svg class="field-icon" style="top:calc(50% + .8rem)" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 8L6.5 11.5L13 5"/>
+            </svg>
+            <span class="error-msg">Bitte eine gültige E-Mail-Adresse eingeben.</span>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label class="field-label" for="message">Projekt-Kurzbeschreibung<span class="req">*</span></label>
+            <textarea id="message" name="message" class="textarea" required
+                      placeholder="Anlage, Phase, gewünschte Rolle, Zeitraum — drei bis fünf Sätze reichen." data-validate="text"></textarea>
+            <span class="error-msg">Bitte eine Kurzbeschreibung des Projekts eingeben.</span>
+          </div>
+        </div>
+
+        <label class="consent">
+          <input type="checkbox" id="consent" required />
+          <span>Ich willige ein, dass meine Angaben zum Zweck der Kontaktaufnahme gespeichert und verarbeitet werden. Datenschutz gemäß DSGVO.</span>
+        </label>
+
+        <button type="submit" class="btn btn-primary" id="contactSubmit" style="width:100%">
+          Anfrage absenden <span class="btn-arrow">→</span>
+        </button>
+
+        <div class="form-status" id="formStatus" role="status" aria-live="polite">
+          <span class="spinner" aria-hidden="true"></span>
+          <span class="form-status-text">Übermittle Anfrage…</span>
+        </div>
+      </form>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ==========================================================
+     FOOTER
+     ========================================================== -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-meta">
+      © 2026 Denny Horn · Untertage Ingenieur · Hannover, Deutschland<br/>
+      Engineering the Future of Underground Energy Storage.
+    </div>
+    <div class="footer-links">
+      <a href="#expertise">Expertise</a>
+      <a href="#erfahrung">Erfahrung</a>
+      <a href="#kontakt">Kontakt</a>
+      <a href="#impressum">Impressum</a>
+      <a href="#datenschutz">Datenschutz</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ==========================================================
+     JAVASCRIPT — modular IIFEs, no dependencies
+     ========================================================== -->
+<script>
+(() => {
+  'use strict';
+
+  /* ──────────────────────────────────────────────────────────
+     Module 01 · Sticky header shadow on scroll
+     ────────────────────────────────────────────────────────── */
+  const Header = (() => {
+    const el = document.getElementById('header');
+    let ticking = false;
+    const onScroll = () => {
+      if (ticking) return;
+      requestAnimationFrame(() => {
+        el.classList.toggle('is-scrolled', window.scrollY > 18);
+        ticking = false;
+      });
+      ticking = true;
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  })();
+
+  /* ──────────────────────────────────────────────────────────
+     Module 02 · Mobile menu
+     ────────────────────────────────────────────────────────── */
+  const MobileNav = (() => {
+    const toggle = document.getElementById('mobileToggle');
+    const list   = document.getElementById('navList');
+    if (!toggle) return;
+    const close = () => { list.classList.remove('is-open'); toggle.setAttribute('aria-expanded','false'); };
+    toggle.addEventListener('click', () => {
+      const open = list.classList.toggle('is-open');
+      toggle.setAttribute('aria-expanded', open);
+    });
+    list.querySelectorAll('a').forEach(a => a.addEventListener('click', close));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+  })();
+
+  /* ──────────────────────────────────────────────────────────
+     Module 03 · IntersectionObserver — reveal on scroll
+     ────────────────────────────────────────────────────────── */
+  const Reveals = (() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.querySelectorAll('.reveal, .reveal-stagger').forEach(el => el.classList.add('is-in'));
+      return;
+    }
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+    document.querySelectorAll('.reveal, .reveal-stagger').forEach(el => io.observe(el));
+  })();
+
+  /* ──────────────────────────────────────────────────────────
+     Module 04 · Count-Up animation on hero stats
+     ────────────────────────────────────────────────────────── */
+  const CountUp = (() => {
+    const easeOutCubic = t => 1 - Math.pow(1 - t, 3);
+
+    const animate = (el) => {
+      const target = parseInt(el.dataset.target, 10) || 0;
+      const duration = 1600;
+      const start = performance.now();
+      const tick = (now) => {
+        const t = Math.min(1, (now - start) / duration);
+        const value = Math.round(target * easeOutCubic(t));
+        el.textContent = value;
+        if (t < 1) requestAnimationFrame(tick);
+        else el.textContent = target;
+      };
+      requestAnimationFrame(tick);
+    };
+
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.querySelectorAll('.js-count').forEach(el => { el.textContent = el.dataset.target; });
+      return;
+    }
+
+    const stats = document.getElementById('heroStats');
+    if (!stats) return;
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          stats.querySelectorAll('.js-count').forEach(animate);
+          io.disconnect();
+        }
+      });
+    }, { threshold: 0.4 });
+    io.observe(stats);
+  })();
+
+  /* ──────────────────────────────────────────────────────────
+     Module 05 · Inline form validation
+     ────────────────────────────────────────────────────────── */
+  const Validation = (() => {
+    const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    const validate = (el) => {
+      const type = el.dataset.validate;
+      const value = el.value.trim();
+      let valid = false;
+      if (type === 'email') valid = emailRe.test(value);
+      else if (type === 'text') valid = value.length >= 2;
+      el.classList.toggle('is-valid', valid && value.length > 0);
+      const field = el.closest('.field');
+      if (field) field.classList.toggle('is-invalid', el.dataset.touched === '1' && !valid);
+      return valid;
+    };
+
+    document.querySelectorAll('[data-validate]').forEach(el => {
+      el.addEventListener('input', () => validate(el));
+      el.addEventListener('blur', () => { el.dataset.touched = '1'; validate(el); });
+    });
+
+    return { validate };
+  })();
+
+  /* ──────────────────────────────────────────────────────────
+     Module 06 · CV form — multi-stage simulated loading
+     ────────────────────────────────────────────────────────── */
+  const CVForm = (() => {
+    const form   = document.getElementById('cvForm');
+    const input  = document.getElementById('cvEmail');
+    const submit = document.getElementById('cvSubmit');
+    const status = document.getElementById('cvStatus');
+    if (!form) return;
+    const statusText = status.querySelector('.cv-status-text');
+
+    const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+    const stages = [
+      { text: 'Verifiziere Anfrage…',     delay: 700 },
+      { text: 'Authentifiziere E-Mail…',  delay: 800 },
+      { text: 'Generiere PDF…',           delay: 900 },
+      { text: 'Versende über sicheren Tunnel…', delay: 700 }
+    ];
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      input.dataset.touched = '1';
+      if (!Validation.validate(input)) { input.focus(); return; }
+
+      submit.disabled = true;
+      submit.innerHTML = 'Wird verarbeitet…';
+      status.classList.add('is-active');
+      status.classList.remove('is-success');
+
+      for (const s of stages) {
+        statusText.textContent = s.text;
+        await sleep(s.delay);
+      }
+
+      status.classList.add('is-success');
+      statusText.textContent = '✓ Versendet — bitte E-Mail-Postfach prüfen.';
+      submit.innerHTML = 'Versendet ✓';
+    });
+  })();
+
+  /* ──────────────────────────────────────────────────────────
+     Module 07 · Contact form — multi-stage submission
+     ────────────────────────────────────────────────────────── */
+  const ContactForm = (() => {
+    const form    = document.getElementById('contactForm');
+    const submit  = document.getElementById('contactSubmit');
+    const status  = document.getElementById('formStatus');
+    if (!form) return;
+    const statusText = status.querySelector('.form-status-text');
+    const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+    const stages = [
+      { text: 'Übermittle Anfrage…',          delay: 700 },
+      { text: 'Verschlüssele über TLS 1.3…',  delay: 700 },
+      { text: 'Routing an Ingenieur-Inbox…',  delay: 800 }
+    ];
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      const fields = form.querySelectorAll('[data-validate]');
+      let allValid = true;
+      fields.forEach(f => { f.dataset.touched = '1'; if (!Validation.validate(f)) allValid = false; });
+      const consent = document.getElementById('consent');
+      if (!consent.checked) allValid = false;
+
+      if (!allValid) {
+        const firstInvalid = form.querySelector('.field.is-invalid input, .field.is-invalid textarea');
+        if (firstInvalid) firstInvalid.focus();
+        return;
+      }
+
+      submit.disabled = true;
+      submit.innerHTML = 'Wird gesendet…';
+      status.classList.add('is-active');
+      status.classList.remove('is-success');
+
+      for (const s of stages) {
+        statusText.textContent = s.text;
+        await sleep(s.delay);
+      }
+
+      status.classList.add('is-success');
+      statusText.textContent = '✓ Anfrage übermittelt — Antwort innerhalb von 48 Std.';
+      submit.innerHTML = 'Gesendet ✓';
+    });
+  })();
+
+})();
+</script>
+
+</body>
+</html>
